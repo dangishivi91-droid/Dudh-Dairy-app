@@ -1,0 +1,11 @@
+.git
+.venv
+Dhudh Dairy App/
+Kirana Store/
+**/__pycache__/
+**/*.py[cod]
+**/node_modules/
+backend/db.sqlite3
+backend/staticfiles/
+frontend/dist/
+frontend/.env*
